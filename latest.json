@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.4.9",
-    "tag":  "v2.4.9",
-    "published_at":  "2026-11-30T03:37:38.6689250Z",
-    "notes":  "v2.4.9：全面适配 Windows 7 SP1 系统（优化 Win7 安全连接、离线根证书兼容、高分屏缩放、无 OCR 视觉锚点与微软雅黑显示），其余智驾、悬浮窗、多开闭环与联机同步功能保持不变。",
+    "version":  "2.5.0",
+    "tag":  "v2.5.0",
+    "published_at":  "2026-12-01T07:40:16.2439351Z",
+    "notes":  "v2.5.0：1) 全面优化英雄属性增幅、战神模式、极速推进与联机同步的数值安全范围，彻底解决高倍增强或智驾开启后延迟弹窗提示或意外中断的问题；2) 完整适配V227新副本「三角洲·潮汐监狱」全自动挑战，支持自动收起遮挡军备页、自动连续开启「天降空投」，并将通关后自动收割时长延长至460秒；3) 修复存档BOSS顺序缺口，支持含铁男在内的全部已解锁BOSS完整清剿，同步升级新秘境、新模式与技能变动的全自动识别，从容应对后续地图更新。",
     "asset":  "JiangShen.exe",
-    "size":  1864704,
-    "sha256":  "44ac30e774ae5679378e419c7824f03b9569ceb09e336c934db4418ce7e695cf",
+    "size":  1864192,
+    "sha256":  "5cae2eccf8dd091dcd7d47784a30310c6cc445a2f482e59d7bd4659f1b3d65dd",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.4.9/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.0/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.4.9"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.0"
 }
