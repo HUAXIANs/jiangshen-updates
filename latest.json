@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.0",
-    "tag":  "v2.5.0",
-    "published_at":  "2026-12-01T07:40:16.2439351Z",
-    "notes":  "v2.5.0：1) 全面优化英雄属性增幅、战神模式、极速推进与联机同步的数值安全范围，彻底解决高倍增强或智驾开启后延迟弹窗提示或意外中断的问题；2) 完整适配V227新副本「三角洲·潮汐监狱」全自动挑战，支持自动收起遮挡军备页、自动连续开启「天降空投」，并将通关后自动收割时长延长至460秒；3) 修复存档BOSS顺序缺口，支持含铁男在内的全部已解锁BOSS完整清剿，同步升级新秘境、新模式与技能变动的全自动识别，从容应对后续地图更新。",
+    "version":  "2.5.1",
+    "tag":  "v2.5.1",
+    "published_at":  "2026-12-03T06:09:28.0920774Z",
+    "notes":  "v2.5.1：1) 全面支持免沙盒原生直接多开：无需安装任何沙盒软件即可一键配置槽位、直开多个 KK 客户端并自动独立接管对应魔兽窗口，多账号并行互不串台（同时保留传统沙盒兼容）；2) 强化多开进程树与窗口严格锁死机制，杜绝跨窗口误操作；3) 完善多轮对局切换稳定性、Win7 SP1 兼容与全大陆免代理云更新。",
     "asset":  "JiangShen.exe",
-    "size":  1864192,
-    "sha256":  "5cae2eccf8dd091dcd7d47784a30310c6cc445a2f482e59d7bd4659f1b3d65dd",
+    "size":  1866752,
+    "sha256":  "ea6de7f0af5f7a7e4dfd32b578f7570e5debefd35192cec9852622309582261a",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.0/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.1/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.0"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.1"
 }
