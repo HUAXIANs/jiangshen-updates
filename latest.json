@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.4",
-    "tag":  "v2.5.4",
-    "published_at":  "2026-12-07T11:30:43.4322478Z",
-    "notes":  "v2.5.4 全面稳定版：严格区分单号闭环与多开并发（单号模式绝不拉起副窗）、进图自动秒级识别直连魔兽、彻底消除悬浮窗闪烁，完整支持英雄模式 N11~N13、悬赏模式、英雄助战与多开并发。",
+    "version":  "2.5.5",
+    "tag":  "v2.5.5",
+    "published_at":  "2026-12-07T12:25:51.5416038Z",
+    "notes":  "v2.5.5 正式版：彻底修复进入魔兽后部分窗口模式/切屏状态下偶发窗口识别失败及状态提示不一致问题，进图自动识别直连更稳更快；完整包含英雄模式 N11~N13、悬赏模式、英雄助战及单号/多开严格隔离支持。",
     "asset":  "JiangShen.exe",
-    "size":  1916928,
-    "sha256":  "89d1d83bd6bd93d9acc7f981e29a7334b995a560a6b22b8126510d29ba4b3392",
+    "size":  1926144,
+    "sha256":  "ed3b96a9797a906596fed4b4e24d1db303e8fa4e8274b68922bc17bc7f8c85cd",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.4/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.5/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.4"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.5"
 }
