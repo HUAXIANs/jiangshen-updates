@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.2",
-    "tag":  "v2.5.2",
-    "published_at":  "2026-12-07T08:08:30.5872813Z",
-    "notes":  "适配 V243 英雄模式（N11~N13）与 N13 悬赏模式自动选择、英雄助战自动择优、多开全窗口并发接管及高难局稳定守护。",
+    "version":  "2.5.3",
+    "tag":  "v2.5.3",
+    "published_at":  "2026-12-07T08:54:01.4891118Z",
+    "notes":  "v2.5.3：全面修复多开第 2..N 窗秒拉与直开无响应问题，优化多窗口焦点输入、并发进图接管及 V243 英雄模式/N13 悬赏模式全适配。",
     "asset":  "JiangShen.exe",
-    "size":  1886720,
-    "sha256":  "258d426c71ce53c18a2552400381303237c6b8b722527ddcc1e665328e6ac701",
+    "size":  1908736,
+    "sha256":  "2004a33f435e2f4baf2aa11246407ee3e251c1d277cf8ac673189f59ae741212",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.2/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.3/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.2"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.3"
 }
