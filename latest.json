@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.6",
-    "tag":  "v2.5.6",
-    "published_at":  "2026-12-07T13:24:51.9462702Z",
-    "notes":  "v2.5.6 正式版：彻底修复进入魔兽后提示「定位 War3 游戏窗口线程失败 / 没有与此对象关联的进程」导致无法直连的问题，统一连接状态与重试提示消除双提示闪烁，加固单号闭环与第 1 主槽隔离防止误拉多开容器；完整保留英雄模式 N11~N13、悬赏模式、英雄助战与自动属性安全护栏。",
+    "version":  "2.5.7",
+    "tag":  "v2.5.7",
+    "published_at":  "2026-12-07T17:51:58.8723447Z",
+    "notes":  "v2.5.7 全闭环防卡死与高阶秘境轮换升级：主线挑战(61阶)与僵尸狂潮(11阶)全面回归局内按防线压力动态推进；通关后自动扫平已解锁存档BOSS、优先进入高价值秘境（三角洲·潮汐监狱优先、周积分满自动轮换攻打不死族与海岛秘境）、自动开启全部阶段空投箱并零等待顺滑退局开启下一轮。",
     "asset":  "JiangShen.exe",
-    "size":  1925632,
-    "sha256":  "1745f2ba2a7490343ac6c392eb4bfebcbb00d78517d6baf7f7720c4585ab4736",
+    "size":  1929728,
+    "sha256":  "54cd4514aab2175ef72decf68e8fb4eaa232fd1b249a9ed5c9149c2cbb15ad7d",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.6/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.7/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.6"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.7"
 }
