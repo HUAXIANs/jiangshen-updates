@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.7",
-    "tag":  "v2.5.7",
-    "published_at":  "2026-12-07T17:51:58.8723447Z",
-    "notes":  "v2.5.7 全闭环防卡死与高阶秘境轮换升级：主线挑战(61阶)与僵尸狂潮(11阶)全面回归局内按防线压力动态推进；通关后自动扫平已解锁存档BOSS、优先进入高价值秘境（三角洲·潮汐监狱优先、周积分满自动轮换攻打不死族与海岛秘境）、自动开启全部阶段空投箱并零等待顺滑退局开启下一轮。",
+    "version":  "2.5.8",
+    "tag":  "v2.5.8",
+    "published_at":  "2026-12-08T14:06:41.6464496Z",
+    "notes":  "v2.5.8：新增本周秘境石头（月亮石/天灾石/潮汐积分）自动识别与实时进度看板；修复月亮石等周上限打满后仍重复进场问题，满额自动跳过切换未满副本或直接退局；支持自动轮换与手动指定目标副本策略。",
     "asset":  "JiangShen.exe",
-    "size":  1929728,
-    "sha256":  "54cd4514aab2175ef72decf68e8fb4eaa232fd1b249a9ed5c9149c2cbb15ad7d",
+    "size":  1944576,
+    "sha256":  "fcf65d7c7439966c7e03028aa0dd09d21bb5c74648daebbf5ee79fe4068f7c12",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.7/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.8/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.7"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.8"
 }
