@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.8",
-    "tag":  "v2.5.8",
-    "published_at":  "2026-12-08T14:06:41.6464496Z",
-    "notes":  "v2.5.8：新增本周秘境石头（月亮石/天灾石/潮汐积分）自动识别与实时进度看板；修复月亮石等周上限打满后仍重复进场问题，满额自动跳过切换未满副本或直接退局；支持自动轮换与手动指定目标副本策略。",
+    "version":  "2.5.9",
+    "tag":  "v2.5.9",
+    "published_at":  "2026-12-08T18:01:42.1012240Z",
+    "notes":  "v2.5.9：修复开启悬赏模式后选关界面消失空白且卡在等待选择关卡的问题；新增【悬赏模式选择】子界面完整识别、两阶段自动确认开局与防空白自愈保护；支持游戏内手动点开悬赏自由调难度后自动接管战斗，并新增 N14悬赏 快捷预设。",
     "asset":  "JiangShen.exe",
-    "size":  1944576,
-    "sha256":  "fcf65d7c7439966c7e03028aa0dd09d21bb5c74648daebbf5ee79fe4068f7c12",
+    "size":  1951232,
+    "sha256":  "89fcbf7a21d9e4fa057df64b649d10314a5ead8389307517a3a73787c4d42888",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.8/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.9/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.8"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.9"
 }
