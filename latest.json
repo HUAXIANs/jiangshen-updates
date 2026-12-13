@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.5.9",
-    "tag":  "v2.5.9",
-    "published_at":  "2026-12-08T18:01:42.1012240Z",
-    "notes":  "v2.5.9：修复开启悬赏模式后选关界面消失空白且卡在等待选择关卡的问题；新增【悬赏模式选择】子界面完整识别、两阶段自动确认开局与防空白自愈保护；支持游戏内手动点开悬赏自由调难度后自动接管战斗，并新增 N14悬赏 快捷预设。",
+    "version":  "2.6.0",
+    "tag":  "v2.6.0",
+    "published_at":  "2026-12-13T06:31:54.7413621Z",
+    "notes":  "全面适配地图新版本：新增英雄模式 N15/N16+ 及高阶模式选关与悬赏挑战一键直达、新增秘境副本与本周石头上限自动识别满额跳过、新版玩法实时联动按钮与全自动闭环体验翻新。",
     "asset":  "JiangShen.exe",
-    "size":  1951232,
-    "sha256":  "89fcbf7a21d9e4fa057df64b649d10314a5ead8389307517a3a73787c4d42888",
+    "size":  1956352,
+    "sha256":  "0334343552f58eee801617293abcb944a417bc03d899daf1c46d0d8fc0a90567",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.5.9/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.6.0/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.5.9"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.6.0"
 }
