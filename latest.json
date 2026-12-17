@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.6.0",
-    "tag":  "v2.6.0",
-    "published_at":  "2026-12-13T06:31:54.7413621Z",
-    "notes":  "全面适配地图新版本：新增英雄模式 N15/N16+ 及高阶模式选关与悬赏挑战一键直达、新增秘境副本与本周石头上限自动识别满额跳过、新版玩法实时联动按钮与全自动闭环体验翻新。",
+    "version":  "2.7.0",
+    "tag":  "v2.7.0",
+    "published_at":  "2026-12-17T10:33:17.5893334Z",
+    "notes":  "v2.7.0 全面适配 1.0.80 新版本与全链路挂机衔接：1) 全面支持 N16+ 新难度、悬赏一~五子阶精准选档、新模式页签及专属【挂机钓鱼】全自动进场收杆；2) 新增【决战皇城】【城堡】等高阶秘境自动识别与周上限智能轮换（已满副本0秒跳过），通关收割期全程自动择优轮间增益弹窗、周期一键拾取合成并自动开启背包宝箱/福袋防满格漏捡；3) 新增每局开局自动确认激活天赋预设、单人每日口令抽奖与活动福利自动领取、可选开局体力扫荡、N16 召唤狼 Boss 锁头防分心、泰坦/五岳剑派/名剑/西游/熊猫史诗羁绊防拆保护及吞噬丹即刻补抽。",
     "asset":  "JiangShen.exe",
-    "size":  1956352,
-    "sha256":  "0334343552f58eee801617293abcb944a417bc03d899daf1c46d0d8fc0a90567",
+    "size":  1964544,
+    "sha256":  "5d785849b8fc543139356e609970e53d24a3743b0701b397890347028b59ae3b",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.6.0/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.7.0/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.6.0"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.7.0"
 }

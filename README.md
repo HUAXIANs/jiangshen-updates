@@ -2,7 +2,7 @@
 
 本仓库托管面向玩家的最新版单文件独立可执行程序 `JiangShen.exe`（双击即用、无需解压）与 `latest.json` 更新清单。
 
-- 最新版本：**v2.6.0**
+- 最新版本：**v2.7.0**
 - 全大陆高速直链：[JiangShen.exe（免代理直连）](https://jiangshen.anqila.xyz/updates/download)
-- GitHub 原始直链：[GitHub Releases](https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.6.0/JiangShen.exe)
-- 文件 SHA-256：`0334343552f58eee801617293abcb944a417bc03d899daf1c46d0d8fc0a90567`
+- GitHub 原始直链：[GitHub Releases](https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.7.0/JiangShen.exe)
+- 文件 SHA-256：`5d785849b8fc543139356e609970e53d24a3743b0701b397890347028b59ae3b`
