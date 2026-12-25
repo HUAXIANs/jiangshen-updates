@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.7.0",
-    "tag":  "v2.7.0",
-    "published_at":  "2026-12-17T10:33:17.5893334Z",
-    "notes":  "v2.7.0 全面适配 1.0.80 新版本与全链路挂机衔接：1) 全面支持 N16+ 新难度、悬赏一~五子阶精准选档、新模式页签及专属【挂机钓鱼】全自动进场收杆；2) 新增【决战皇城】【城堡】等高阶秘境自动识别与周上限智能轮换（已满副本0秒跳过），通关收割期全程自动择优轮间增益弹窗、周期一键拾取合成并自动开启背包宝箱/福袋防满格漏捡；3) 新增每局开局自动确认激活天赋预设、单人每日口令抽奖与活动福利自动领取、可选开局体力扫荡、N16 召唤狼 Boss 锁头防分心、泰坦/五岳剑派/名剑/西游/熊猫史诗羁绊防拆保护及吞噬丹即刻补抽。",
+    "version":  "2.8.0",
+    "tag":  "v2.8.0",
+    "published_at":  "2026-12-25T02:08:45.7505626Z",
+    "notes":  "适配地图 1.0.80~1.0.94 全版本新内容：全面修复三角洲 S1（潮汐监狱）与 S2（航天基地）个人空投及阶段赛季空投自动领取开箱闭环，支持同局双刷 S2+S1；新增 N17 难度与 16 层僵尸狂潮、决战皇城 10 层、不死族第四城、海岛秘境 25 层及每周 5 把上限满额 0 秒自动跳过；新增局内自动开启 3 神器合成、N11+ 新手套一键购齐、满级 MAX 选项防溢出过滤、复仇者联盟等新流派权重及 6 阶神话英雄进化衔接。",
     "asset":  "JiangShen.exe",
-    "size":  1964544,
-    "sha256":  "5d785849b8fc543139356e609970e53d24a3743b0701b397890347028b59ae3b",
+    "size":  1970688,
+    "sha256":  "b94241dd6e8e30c0079a2b1af0d2fe77920347b43d88e1b91ffb66e177eeb2ca",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.7.0/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.8.0/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.7.0"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.8.0"
 }
