@@ -1,15 +1,15 @@
 {
     "schema":  1,
     "product":  "JiangShenHud",
-    "version":  "2.8.0",
-    "tag":  "v2.8.0",
-    "published_at":  "2026-12-25T02:08:45.7505626Z",
-    "notes":  "适配地图 1.0.80~1.0.94 全版本新内容：全面修复三角洲 S1（潮汐监狱）与 S2（航天基地）个人空投及阶段赛季空投自动领取开箱闭环，支持同局双刷 S2+S1；新增 N17 难度与 16 层僵尸狂潮、决战皇城 10 层、不死族第四城、海岛秘境 25 层及每周 5 把上限满额 0 秒自动跳过；新增局内自动开启 3 神器合成、N11+ 新手套一键购齐、满级 MAX 选项防溢出过滤、复仇者联盟等新流派权重及 6 阶神话英雄进化衔接。",
+    "version":  "2.9.0",
+    "tag":  "v2.9.0",
+    "published_at":  "2027-01-01T10:20:27.5975466Z",
+    "notes":  "v2.9.0 全量适配地图 1.0.102：1) 新增英雄 N18 与 N18 悬赏快捷选关，完整支持 N18 开放的 65 层主线全自动推进；2) 通关收割自动清剿 N18 新增存档首领【熊猫酒仙】与【梦之回廊·常胜将军】；3) 全适配正式开启的【守卫剑阁】（刷三国宝库军功/王朗）与【海岛秘境 26~30 层】；4) 全接入 10 个新增海克斯智能择优（已拥有 UR/神话英雄时自动规避【随机进化】防误洗）、每 20 波主线随机事件 4 选 1、可叠加【吞噬丹】快速连吃与【龙族】满手牌防卡死、QWER 35 级上限四核技能养成及英雄专属卡组联动；5) 自动顺领元旦活动、开服福利、三国宝库与庄园祭坛免费奖励。",
     "asset":  "JiangShen.exe",
-    "size":  1970688,
-    "sha256":  "b94241dd6e8e30c0079a2b1af0d2fe77920347b43d88e1b91ffb66e177eeb2ca",
+    "size":  1973248,
+    "sha256":  "7c132439bc6e89987e7df9351eaab2112817a9dfd4dac0faf5c9289550b35761",
     "vmp_protected":  true,
-    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.8.0/JiangShen.exe",
+    "download_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/download/v2.9.0/JiangShen.exe",
     "mirror_url":  "https://jiangshen.anqila.xyz/updates/download",
-    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.8.0"
+    "page_url":  "https://github.com/HUAXIANs/jiangshen-updates/releases/tag/v2.9.0"
 }
